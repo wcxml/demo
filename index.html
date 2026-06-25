@@ -1,0 +1,479 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Amazon Seller Central</title>
+  <meta name="description" content="Amazon Seller Central — 卖家平台首页（本地演示）">
+  <!-- 本地演示：配置域名后访问 http://locasellercentral.amazon.co.uk:8080/home -->
+  <link rel="stylesheet" href="css/common.css">
+  <link rel="stylesheet" href="css/home.css">
+</head>
+<body class="home-page">
+  <header class="sc-header home-header">
+    <!-- 第一行：主顶栏 -->
+    <div class="home-header-top">
+      <div class="home-header-left">
+        <button type="button" class="home-hamburger" aria-label="菜单">
+          <span></span><span></span><span></span>
+        </button>
+        <a href="index.html" class="home-logo" aria-label="Seller Central">
+          <span class="home-logo-amazon">amazon</span>
+          <span class="home-logo-sc">seller central</span>
+          <span class="home-logo-region">europe</span>
+        </a>
+        <span class="home-header-divider" aria-hidden="true"></span>
+        <button type="button" class="home-market-select" title="选择商城">
+          <span class="home-market-text">ALIBABA | 德国</span>
+          <span class="home-market-caret">▾</span>
+        </button>
+      </div>
+
+      <div class="home-search">
+        <input type="text" class="home-search-input" placeholder="搜索" aria-label="搜索">
+        <button type="button" class="home-search-submit" aria-label="搜索">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.2"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5L21 21"/></svg>
+        </button>
+      </div>
+
+      <div class="home-header-right">
+        <label class="home-toggle-row">
+          <span class="home-toggle-switch"><span class="knob"></span></span>
+          <span class="home-toggle-label">新版卖家平台</span>
+        </label>
+        <button type="button" class="home-header-icon" title="新功能" aria-label="新功能">
+          <svg class="home-icon-sparkle" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M9 4.8 6.4 10.1 1.2 11.7l5.2 1.6L9 18.3l2.6-5 5.2-1.6-5.2-1.6L9 4.8z"/><path d="M18.1 3.6l-.62 1.38-1.38.62 1.38.62.62 1.38.62-1.38 1.38-.62-1.38-.62-.62-1.38z"/></svg>
+        </button>
+        <a href="#" class="home-header-icon" title="消息" aria-label="消息">
+          <svg class="home-icon-mail" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linejoin="round" aria-hidden="true"><rect x="4.25" y="6.75" width="15.5" height="11.5" rx="0.25"/><path d="M4.25 6.75 12 13.25l7.75-6.5"/></svg>
+        </a>
+        <div class="sc-dropdown-wrap home-settings-wrap">
+          <button type="button" class="home-header-icon home-settings-btn" id="settings-btn" title="设置" aria-label="设置" aria-expanded="false" aria-haspopup="true">
+            <svg class="home-icon-gear" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+              <path d="M12 15a3 3 0 100-6 3 3 0 000 6z"/>
+              <path d="M19.4 15a1.65 1.65 0 00.33 1.82l.06.06a2 2 0 01-2.83 2.83l-.06-.06a1.65 1.65 0 00-1.82-.33 1.65 1.65 0 00-1 1.51V21a2 2 0 01-4 0v-.09A1.65 1.65 0 009 19.4a1.65 1.65 0 00-1.82.33l-.06.06a2 2 0 01-2.83-2.83l.06-.06A1.65 1.65 0 004.68 15a1.65 1.65 0 00-1.51-1H3a2 2 0 010-4h.09A1.65 1.65 0 004.6 9a1.65 1.65 0 00-.33-1.82l-.06-.06a2 2 0 012.83-2.83l.06.06A1.65 1.65 0 009 4.68a1.65 1.65 0 001-1.51V3a2 2 0 014 0v.09a1.65 1.65 0 001 1.51 1.65 1.65 0 001.82-.33l.06-.06a2 2 0 012.83 2.83l-.06.06A1.65 1.65 0 0019.4 9a1.65 1.65 0 001.51 1H21a2 2 0 010 4h-.09a1.65 1.65 0 00-1.51 1z"/>
+            </svg>
+          </button>
+          <div class="sc-dropdown home-settings-menu" id="settings-menu" role="menu">
+            <a href="account_info.html" role="menuitem">账户信息</a>
+            <a href="#" role="menuitem">管理账户</a>
+            <a href="#" role="menuitem">通知首选项</a>
+            <a href="#" role="menuitem">登录设置</a>
+            <a href="#" role="menuitem">退货设置</a>
+            <a href="#" role="menuitem">礼品选项</a>
+            <a href="#" role="menuitem">"配送设置"</a>
+            <a href="#" role="menuitem">税务设置</a>
+            <a href="#" role="menuitem">用户权限</a>
+            <a href="#" role="menuitem">您的信息和政策</a>
+            <a href="#" role="menuitem">亚马逊物流</a>
+            <a href="#" class="home-settings-logout" role="menuitem">退出</a>
+          </div>
+        </div>
+        <button type="button" class="home-lang-btn" title="语言">
+          <span>ZH</span>
+          <span class="home-lang-caret">▾</span>
+        </button>
+        <a href="#" class="home-help-link">帮助</a>
+      </div>
+    </div>
+
+    <!-- 第二行：快捷导航 -->
+    <div class="home-subnav-wrap">
+      <nav class="home-subnav" aria-label="快捷导航">
+        <a href="index.html" class="home-subnav-home" title="首页" aria-label="首页">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 3l9 8h-3v9H6v-9H3l9-8z"/></svg>
+        </a>
+        <a href="#">添加商品</a>
+        <a href="inventory.html">管理所有库存</a>
+        <a href="#">批量上传商品</a>
+        <a href="#">管理定价</a>
+        <a href="#">秒杀</a>
+        <a href="#">优惠券</a>
+        <a href="#">广告活动管理</a>
+        <a href="#">vine</a>
+        <a href="#">资料</a>
+        <a href="#">A+ 商品描述管理器</a>
+        <a href="#">账户状况</a>
+        <a href="#">业绩通知</a>
+        <a href="#">Voice of the Customer</a>
+        <a href="#">卖家管理服务</a>
+        <a href="#">管理订单</a>
+        <a href="#">管理亚马逊物流货件和货件计划</a>
+        <a href="#">品牌分析</a>
+        <a href="#">付款</a>
+        <a href="#">Upload Images</a>
+        <a href="#">上传并管理视频</a>
+        <a href="#">退货</a>
+        <a href="#">价格修订</a>
+        <a href="#">管理 SAFE-T 索赔</a>
+        <a href="#">亚马逊物流库存控制面板</a>
+        <a href="#">Customer Reviews</a>
+        <a href="#">库存规划</a>
+        <a href="#">管理退货</a>
+        <a href="#">及时状态</a>
+      </nav>
+      <button type="button" class="home-subnav-edit">编辑</button>
+    </div>
+  </header>
+
+  <div class="home-content">
+    <div class="home-greet-banner">
+      <p>晚上好，你在所有商城的账户状态良好</p>
+      <div class="home-greet-actions">
+        <button type="button" class="btn-white">激活卖家</button>
+        <button type="button" class="btn-outline">了解更多信息</button>
+      </div>
+    </div>
+
+    <div class="home-body">
+      <aside class="home-sidebar">
+        <!-- 操作 -->
+        <div class="home-widget home-ops-widget">
+          <div class="home-widget-head">
+            <span>操作</span>
+            <span class="ops-badge">4</span>
+          </div>
+          <div class="home-widget-body home-ops-body">
+            <div class="ops-alert-card">
+              <span class="ops-warn-icon" aria-hidden="true">
+                <svg width="18" height="18" viewBox="0 0 24 24"><path fill="#f0ad4e" d="M12 2L1 21h22L12 2zm0 4l7.5 13h-15L12 6zm-1 5v4h2v-4h-2zm0 6v2h2v-2h-2z"/></svg>
+              </span>
+              <div class="ops-alert-text">
+                您的账户状况良好。请继续监控绩效指标，以确保在所有商城保持良好的销售权限。
+              </div>
+            </div>
+            <div class="ops-alert-card">
+              <span class="ops-warn-icon" aria-hidden="true">
+                <svg width="18" height="18" viewBox="0 0 24 24"><path fill="#f0ad4e" d="M12 2L1 21h22L12 2zm0 4l7.5 13h-15L12 6zm-1 5v4h2v-4h-2zm0 6v2h2v-2h-2z"/></svg>
+              </span>
+              <div class="ops-alert-text">
+                请验证您的业务信息以继续销售。
+                <a href="account_info.html" class="ops-act-link">立即操作</a>
+              </div>
+            </div>
+
+            <div class="ops-section">
+              <div class="ops-section-title">您的付款计划</div>
+              <p class="ops-section-text">专业销售账户 · 下一笔付款预计 6 月 5 日</p>
+            </div>
+
+            <div class="ops-section ops-section-menu">
+              <div class="ops-section-head">
+                <div class="ops-section-title">根据无须批准的建议创建库存</div>
+                <button type="button" class="ops-kebab" title="更多" aria-label="更多">⋮</button>
+              </div>
+              <p class="ops-section-text">查看系统为您推荐的补货建议，一键创建入库计划。</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- 买家消息（含卖家论坛、卖家新闻） -->
+        <div class="home-widget home-msg-widget">
+          <div class="home-widget-head home-msg-head">
+            <span>买家消息</span>
+            <div class="home-msg-head-tools">
+              <button type="button" class="msg-refresh-btn" title="刷新" aria-label="刷新">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M23 4v6h-6M1 20v-6h6"/><path d="M3.5 9a9 9 0 0114-4.5L23 10M1 14l5.5 5.5A9 9 0 0020.5 15"/></svg>
+              </button>
+              <button type="button" class="ops-kebab" aria-label="更多">⋮</button>
+            </div>
+          </div>
+          <div class="home-widget-body home-msg-body">
+            <div class="msg-subsection">
+              <h4 class="msg-subtitle">卖家论坛</h4>
+              <ul class="msg-feed-list">
+                <li class="msg-feed-item">
+                  <a href="#" class="msg-feed-link">Fragen zu Steuerbescheinigungen und Umsatzsteuer in Deutschland</a>
+                  <div class="msg-feed-date">5 月 25</div>
+                  <div class="msg-feed-stats">
+                    <span class="msg-stat"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15a2 2 0 01-2 2H7l-4 4V5a2 2 0 012-2h14a2 2 0 012 2z"/></svg> 23</span>
+                    <span class="msg-stat"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.8 4.6a5.5 5.5 0 00-7.8 0L12 5.6l-1-1a5.5 5.5 0 00-7.8 7.8l1 1L12 21l7.8-7.6 1-1a5.5 5.5 0 000-7.8z"/></svg> 2</span>
+                  </div>
+                </li>
+                <li class="msg-feed-item">
+                  <a href="#" class="msg-feed-link">ASIN gesperrt wegen angeblicher Markenrechtsverletzung – was tun?</a>
+                  <div class="msg-feed-date">5 月 24</div>
+                  <div class="msg-feed-stats">
+                    <span class="msg-stat"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15a2 2 0 01-2 2H7l-4 4V5a2 2 0 012-2h14a2 2 0 012 2z"/></svg> 41</span>
+                    <span class="msg-stat"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.8 4.6a5.5 5.5 0 00-7.8 0L12 5.6l-1-1a5.5 5.5 0 00-7.8 7.8l1 1L12 21l7.8-7.6 1-1a5.5 5.5 0 000-7.8z"/></svg> 5</span>
+                  </div>
+                </li>
+                <li class="msg-feed-item">
+                  <a href="#" class="msg-feed-link">FBA Lagerbestand – wie lange dauert die Einlagerung aktuell?</a>
+                  <div class="msg-feed-date">5 月 23</div>
+                  <div class="msg-feed-stats">
+                    <span class="msg-stat"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15a2 2 0 01-2 2H7l-4 4V5a2 2 0 012-2h14a2 2 0 012 2z"/></svg> 18</span>
+                    <span class="msg-stat"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.8 4.6a5.5 5.5 0 00-7.8 0L12 5.6l-1-1a5.5 5.5 0 00-7.8 7.8l1 1L12 21l7.8-7.6 1-1a5.5 5.5 0 000-7.8z"/></svg> 1</span>
+                  </div>
+                </li>
+              </ul>
+            </div>
+
+            <div class="msg-subsection msg-subsection-news">
+              <h4 class="msg-subtitle">卖家新闻</h4>
+              <ul class="msg-feed-list">
+                <li class="msg-feed-item">
+                  <a href="#" class="msg-feed-link">通过网络研讨会了解 2024 年多渠道配送 (MCF) 的最新动态</a>
+                  <div class="msg-feed-date">5 月 24</div>
+                  <div class="msg-feed-stats">
+                    <span class="msg-stat"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15a2 2 0 01-2 2H7l-4 4V5a2 2 0 012-2h14a2 2 0 012 2z"/></svg> 12</span>
+                    <span class="msg-stat"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.8 4.6a5.5 5.5 0 00-7.8 0L12 5.6l-1-1a5.5 5.5 0 00-7.8 7.8l1 1L12 21l7.8-7.6 1-1a5.5 5.5 0 000-7.8z"/></svg> 8</span>
+                  </div>
+                </li>
+                <li class="msg-feed-item">
+                  <a href="#" class="msg-feed-link">5 分钟建议：用 A+ 内容为销售助力</a>
+                  <div class="msg-feed-date">4 月 1</div>
+                  <div class="msg-feed-stats">
+                    <span class="msg-stat"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15a2 2 0 01-2 2H7l-4 4V5a2 2 0 012-2h14a2 2 0 012 2z"/></svg> 6</span>
+                    <span class="msg-stat"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.8 4.6a5.5 5.5 0 00-7.8 0L12 5.6l-1-1a5.5 5.5 0 00-7.8 7.8l1 1L12 21l7.8-7.6 1-1a5.5 5.5 0 000-7.8z"/></svg> 3</span>
+                  </div>
+                </li>
+                <li class="msg-feed-item">
+                  <a href="#" class="msg-feed-link">欧洲站 Prime 会员日：卖家备战清单与资源汇总</a>
+                  <div class="msg-feed-date">3 月 28</div>
+                  <div class="msg-feed-stats">
+                    <span class="msg-stat"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15a2 2 0 01-2 2H7l-4 4V5a2 2 0 012-2h14a2 2 0 012 2z"/></svg> 9</span>
+                    <span class="msg-stat"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.8 4.6a5.5 5.5 0 00-7.8 0L12 5.6l-1-1a5.5 5.5 0 00-7.8 7.8l1 1L12 21l7.8-7.6 1-1a5.5 5.5 0 000-7.8z"/></svg> 4</span>
+                  </div>
+                </li>
+              </ul>
+              <a href="#" class="msg-view-all">查看全部</a>
+            </div>
+          </div>
+        </div>
+      </aside>
+
+      <main class="home-main">
+        <div class="home-snapshot">
+          <div class="home-snapshot-header">
+            <h3>全局快照</h3>
+            <div class="home-snapshot-tools">
+              <button type="button" class="snap-tool-btn" title="信息" aria-label="信息">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4M12 8h.01"/></svg>
+              </button>
+              <button type="button" class="snap-tool-btn" title="自定义" aria-label="自定义">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 15a3 3 0 100-6 3 3 0 000 6z"/><path d="M19.4 15a1.65 1.65 0 00.33 1.82l.06.06a2 2 0 01-2.83 2.83l-.06-.06a1.65 1.65 0 00-1.82-.33 1.65 1.65 0 00-1 1.51V21a2 2 0 01-4 0v-.09A1.65 1.65 0 009 19.4a1.65 1.65 0 00-1.82.33l-.06.06a2 2 0 01-2.83-2.83l.06-.06A1.65 1.65 0 004.68 15a1.65 1.65 0 00-1.51-1H3a2 2 0 010-4h.09A1.65 1.65 0 004.6 9a1.65 1.65 0 00-.33-1.82l-.06-.06a2 2 0 012.83-2.83l.06.06A1.65 1.65 0 009 4.68a1.65 1.65 0 001-1.51V3a2 2 0 014 0v.09a1.65 1.65 0 001 1.51 1.65 1.65 0 001.82-.33l.06-.06a2 2 0 012.83 2.83l-.06.06A1.65 1.65 0 0019.4 9a1.65 1.65 0 001.51 1H21a2 2 0 010 4h-.09a1.65 1.65 0 00-1.51 1z"/></svg>
+              </button>
+            </div>
+          </div>
+
+          <div class="home-snapshot-body">
+            <div class="home-snapshot-main">
+              <div class="home-snapshot-row1">
+                <div class="snap-metric snap-metric-chart">
+                  <div class="snap-metric-label">销售额</div>
+                  <div class="snap-metric-value">€55.97</div>
+                  <svg class="snap-sparkline" viewBox="0 0 120 32" preserveAspectRatio="none" aria-hidden="true">
+                    <defs>
+                      <linearGradient id="sparkFill" x1="0" y1="0" x2="0" y2="1">
+                        <stop offset="0%" stop-color="#007185" stop-opacity="0.25"/>
+                        <stop offset="100%" stop-color="#007185" stop-opacity="0"/>
+                      </linearGradient>
+                    </defs>
+                    <path d="M0,28 L0,22 L15,20 L30,24 L45,14 L60,18 L75,10 L90,14 L105,8 L120,12 L120,32 Z" fill="url(#sparkFill)"/>
+                    <polyline fill="none" stroke="#007185" stroke-width="2" points="0,22 15,20 30,24 45,14 60,18 75,10 90,14 105,8 120,12"/>
+                  </svg>
+                </div>
+                <div class="snap-metric">
+                  <div class="snap-metric-label">买家消息</div>
+                  <div class="snap-metric-value">0</div>
+                  <div class="snap-metric-sub">过去 7 天</div>
+                </div>
+                <div class="snap-metric">
+                  <div class="snap-metric-label">广告费用</div>
+                  <div class="snap-metric-value">€23.42</div>
+                </div>
+                <div class="snap-metric">
+                  <div class="snap-metric-label">全球销售额总计</div>
+                  <div class="snap-metric-value">€319.50</div>
+                </div>
+                <div class="snap-metric">
+                  <div class="snap-metric-label">销售额</div>
+                  <div class="snap-metric-value">€1,184.00</div>
+                </div>
+                <div class="snap-metric">
+                  <div class="snap-metric-label">订单</div>
+                  <div class="snap-metric-value">521</div>
+                </div>
+              </div>
+
+              <div class="home-snapshot-row2">
+                <div class="snap-sub-metric">
+                  <span class="snap-sub-label">广告销售额</span>
+                  <span class="snap-sub-value">3,015</span>
+                </div>
+                <div class="snap-sub-metric">
+                  <span class="snap-sub-label">点击通过率</span>
+                  <span class="snap-sub-value">7</span>
+                </div>
+                <div class="snap-sub-metric">
+                  <span class="snap-sub-label">现有库存占比</span>
+                  <span class="snap-sub-value snap-up">85% <span class="snap-arrow">▲</span></span>
+                </div>
+                <div class="snap-sub-metric snap-rating">
+                  <span class="snap-sub-label">卖家评级</span>
+                  <div class="snap-rating-row">
+                    <span class="snap-sub-value">4.01</span>
+                    <div class="snap-stars" aria-label="4.01 星">
+                      <span class="filled">★</span><span class="filled">★</span><span class="filled">★</span><span class="filled">★</span><span class="half">★</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="home-snapshot-fba">
+              <div class="snap-fba-item">
+                <span class="snap-fba-label">FBA 缺货率</span>
+                <span class="snap-fba-value">0</span>
+              </div>
+              <div class="snap-fba-item">
+                <span class="snap-fba-label">FBA 待处理</span>
+                <span class="snap-fba-value">0</span>
+              </div>
+              <div class="snap-fba-item">
+                <span class="snap-fba-label">移除中的冗余库存</span>
+                <span class="snap-fba-value">2</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <section class="home-rec-section">
+          <h3>建议</h3>
+          <div class="home-rec-grid">
+            <!-- 1 账户状况 - 红心+心电图 -->
+            <div class="home-rec-card">
+              <h4>账户状况</h4>
+              <div class="home-rec-icon">
+                <svg width="120" height="72" viewBox="0 0 120 72" aria-hidden="true">
+                  <path d="M60 58 C60 42 48 28 36 28 C24 28 18 38 18 48" fill="none" stroke="#e7e7e7" stroke-width="3"/>
+                  <path d="M42 48 L48 38 L54 44 L60 32 L66 40 L72 36 L78 48" fill="none" stroke="#cc0c39" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+                  <path d="M60 20 C52 12 40 14 36 24 C32 34 40 44 60 52 C80 44 88 34 84 24 C80 14 68 12 60 20 Z" fill="#cc0c39"/>
+                </svg>
+              </div>
+              <div class="home-rec-metric">
+                <span class="pct">0.7%</span>
+                <span class="check">✓</span>
+              </div>
+              <p class="rec-desc">账户状况评级（过去 60 天）</p>
+              <a href="account_info.html" class="btn-teal">了解详情</a>
+            </div>
+
+            <!-- 2 全球库存规划 - 纸箱+星星 -->
+            <div class="home-rec-card">
+              <h4>全球库存规划</h4>
+              <div class="home-rec-icon">
+                <svg width="120" height="72" viewBox="0 0 120 72" aria-hidden="true">
+                  <polygon points="20,48 60,28 100,48 100,58 20,58" fill="#c4a574" stroke="#8b6914" stroke-width="1"/>
+                  <polygon points="20,48 60,28 60,58 20,58" fill="#d4b896"/>
+                  <polygon points="60,28 100,48 60,58" fill="#a08050"/>
+                  <line x1="20" y1="48" x2="100" y2="48" stroke="#8b6914" stroke-width="1"/>
+                  <text x="88" y="24" fill="#ff9900" font-size="14">★</text>
+                  <text x="72" y="18" fill="#ff9900" font-size="10">★</text>
+                  <text x="95" y="38" fill="#ff9900" font-size="8">★</text>
+                </svg>
+              </div>
+              <p class="rec-desc">查看补货建议，避免缺货影响销售。</p>
+              <a href="inventory.html" class="btn-teal">查看库存规划</a>
+            </div>
+
+            <!-- 3 品牌分析 - 放大镜+折线 -->
+            <div class="home-rec-card">
+              <h4>品牌分析</h4>
+              <div class="home-rec-icon">
+                <svg width="120" height="72" viewBox="0 0 120 72" aria-hidden="true">
+                  <circle cx="48" cy="36" r="22" fill="none" stroke="#007185" stroke-width="3"/>
+                  <line x1="64" y1="52" x2="88" y2="62" stroke="#007185" stroke-width="4" stroke-linecap="round"/>
+                  <polyline points="32,44 42,36 52,40 62,28" fill="none" stroke="#007eb9" stroke-width="2.5" stroke-linecap="round"/>
+                </svg>
+              </div>
+              <p class="rec-desc">了解搜索词表现与品牌指标。</p>
+              <a href="#" class="btn-teal">查看品牌分析</a>
+            </div>
+
+            <!-- 4 全球商品信息 - 世界地图节点 -->
+            <div class="home-rec-card">
+              <h4>全球商品信息</h4>
+              <div class="home-rec-icon">
+                <svg width="120" height="72" viewBox="0 0 120 72" aria-hidden="true">
+                  <ellipse cx="60" cy="38" rx="48" ry="28" fill="#1a3a5c"/>
+                  <ellipse cx="60" cy="38" rx="44" ry="24" fill="#234a6e"/>
+                  <circle cx="40" cy="32" r="3" fill="#5eb5d4"/>
+                  <circle cx="72" cy="28" r="3" fill="#5eb5d4"/>
+                  <circle cx="55" cy="48" r="3" fill="#5eb5d4"/>
+                  <circle cx="85" cy="40" r="2.5" fill="#5eb5d4"/>
+                  <line x1="40" y1="32" x2="72" y2="28" stroke="#5eb5d4" stroke-width="1" opacity=".7"/>
+                  <line x1="72" y1="28" x2="55" y2="48" stroke="#5eb5d4" stroke-width="1" opacity=".7"/>
+                  <line x1="55" y1="48" x2="85" y2="40" stroke="#5eb5d4" stroke-width="1" opacity=".7"/>
+                </svg>
+              </div>
+              <p class="rec-desc">统一管理各商城的商品详情。</p>
+              <a href="#" class="btn-teal">管理全球商品信息</a>
+            </div>
+
+            <!-- 5 业务报告 - 新功能大字 -->
+            <div class="home-rec-card">
+              <h4>业务报告</h4>
+              <div class="home-rec-feature-title">新功能</div>
+              <p class="rec-desc">体验全新业务报告界面与数据视图。</p>
+              <a href="#" class="btn-teal">立即体验</a>
+            </div>
+
+            <!-- 6 亚马逊物流库存 - 仓库人员 -->
+            <div class="home-rec-card">
+              <h4>亚马逊物流库存</h4>
+              <div class="home-rec-icon">
+                <svg width="120" height="72" viewBox="0 0 120 72" aria-hidden="true">
+                  <rect x="0" y="0" width="120" height="72" fill="#e8eef2"/>
+                  <rect x="8" y="20" width="50" height="40" fill="#b8c5ce" opacity=".5"/>
+                  <rect x="62" y="24" width="50" height="36" fill="#b8c5ce" opacity=".5"/>
+                  <circle cx="60" cy="22" r="10" fill="#f0c8a0"/>
+                  <rect x="48" y="32" width="24" height="28" rx="4" fill="#007185"/>
+                  <rect x="52" y="38" width="16" height="8" fill="#ff9900" opacity=".8"/>
+                  <rect x="44" y="58" width="10" height="6" fill="#333"/>
+                  <rect x="66" y="58" width="10" height="6" fill="#333"/>
+                </svg>
+              </div>
+              <p class="rec-desc">查看 FBA 库存健康状况与建议。</p>
+              <a href="inventory.html" class="btn-teal">查看库存状况</a>
+            </div>
+
+            <!-- 7 全球商品需求 - 数字 65 / 5 -->
+            <div class="home-rec-card">
+              <h4>全球商品需求</h4>
+              <div class="home-rec-big-num">
+                <div><span>65</span><small>个机会</small></div>
+                <div><span>5</span><small>个商城</small></div>
+              </div>
+              <p class="rec-desc">发现高需求商品，拓展全球销售。</p>
+              <a href="#" class="btn-teal">打造更多商品</a>
+            </div>
+
+            <!-- 8 教程和培训 - 笔记本人物 -->
+            <div class="home-rec-card">
+              <h4>教程和培训</h4>
+              <div class="home-rec-icon">
+                <svg width="120" height="72" viewBox="0 0 120 72" aria-hidden="true">
+                  <rect x="0" y="0" width="120" height="72" fill="#f5f0e8"/>
+                  <rect x="28" y="38" width="64" height="8" rx="2" fill="#c4b8a8"/>
+                  <rect x="24" y="44" width="72" height="6" fill="#a09080"/>
+                  <rect x="32" y="28" width="48" height="32" rx="3" fill="#37475a"/>
+                  <rect x="36" y="32" width="40" height="22" fill="#5a6a7a"/>
+                  <circle cx="88" cy="24" r="12" fill="#f0c8a0"/>
+                  <path d="M76 36 Q88 32 100 38" fill="#5a6a7a"/>
+                </svg>
+              </div>
+              <p class="rec-desc">免费课程与指南，助您提升运营能力。</p>
+              <a href="#" class="btn-teal">访问卖家大学</a>
+            </div>
+          </div>
+        </section>
+      </main>
+    </div>
+  </div>
+
+  <button type="button" class="home-feedback-btn">反馈</button>
+  <script src="js/common.js"></script>
+</body>
+</html>

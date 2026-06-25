@@ -1,0 +1,658 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>管理所有库存 - Amazon Seller Central</title>
+  <link rel="stylesheet" href="css/common.css">
+  <link rel="stylesheet" href="css/home.css">
+  <link rel="stylesheet" href="css/inventory.css">
+</head>
+<body class="home-page inv-page">
+  <header class="sc-header home-header">
+    <div class="home-header-top">
+      <div class="home-header-left">
+        <button type="button" class="home-hamburger" aria-label="菜单">
+          <span></span><span></span><span></span>
+        </button>
+        <a href="index.html" class="home-logo" aria-label="Seller Central">
+          <span class="home-logo-amazon">amazon</span>
+          <span class="home-logo-sc">seller central</span>
+          <span class="home-logo-region">europe</span>
+        </a>
+        <span class="home-header-divider" aria-hidden="true"></span>
+        <button type="button" class="home-market-select" title="选择商城">
+          <span class="home-market-text">ALIBABA | 德国</span>
+          <span class="home-market-caret">▾</span>
+        </button>
+      </div>
+      <div class="home-search">
+        <input type="text" class="home-search-input" placeholder="搜索" aria-label="搜索">
+        <button type="button" class="home-search-submit" aria-label="搜索">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.2"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5L21 21"/></svg>
+        </button>
+      </div>
+      <div class="home-header-right">
+        <label class="home-toggle-row">
+          <span class="home-toggle-switch"><span class="knob"></span></span>
+          <span class="home-toggle-label">新版卖家平台</span>
+        </label>
+        <button type="button" class="home-header-icon" title="新功能" aria-label="新功能">
+          <svg class="home-icon-sparkle" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M9 4.8 6.4 10.1 1.2 11.7l5.2 1.6L9 18.3l2.6-5 5.2-1.6-5.2-1.6L9 4.8z"/><path d="M18.1 3.6l-.62 1.38-1.38.62 1.38.62.62 1.38.62-1.38 1.38-.62-1.38-.62-.62-1.38z"/></svg>
+        </button>
+        <a href="#" class="home-header-icon" title="消息" aria-label="消息">
+          <svg class="home-icon-mail" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linejoin="round" aria-hidden="true"><rect x="4.25" y="6.75" width="15.5" height="11.5" rx="0.25"/><path d="M4.25 6.75 12 13.25l7.75-6.5"/></svg>
+        </a>
+        <div class="sc-dropdown-wrap home-settings-wrap">
+          <button type="button" class="home-header-icon home-settings-btn" id="settings-btn" title="设置" aria-label="设置" aria-expanded="false" aria-haspopup="true">
+            <svg class="home-icon-gear" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+              <path d="M12 15a3 3 0 100-6 3 3 0 000 6z"/>
+              <path d="M19.4 15a1.65 1.65 0 00.33 1.82l.06.06a2 2 0 01-2.83 2.83l-.06-.06a1.65 1.65 0 00-1.82-.33 1.65 1.65 0 00-1 1.51V21a2 2 0 01-4 0v-.09A1.65 1.65 0 009 19.4a1.65 1.65 0 00-1.82.33l-.06.06a2 2 0 01-2.83-2.83l.06-.06A1.65 1.65 0 004.68 15a1.65 1.65 0 00-1.51-1H3a2 2 0 010-4h.09A1.65 1.65 0 004.6 9a1.65 1.65 0 00-.33-1.82l-.06-.06a2 2 0 012.83-2.83l.06.06A1.65 1.65 0 009 4.68a1.65 1.65 0 001-1.51V3a2 2 0 014 0v.09a1.65 1.65 0 001 1.51 1.65 1.65 0 001.82-.33l.06-.06a2 2 0 012.83 2.83l-.06.06A1.65 1.65 0 0019.4 9a1.65 1.65 0 001.51 1H21a2 2 0 010 4h-.09a1.65 1.65 0 00-1.51 1z"/>
+            </svg>
+          </button>
+          <div class="sc-dropdown home-settings-menu" id="settings-menu" role="menu">
+            <a href="account_info.html" role="menuitem">账户信息</a>
+            <a href="#" role="menuitem">管理账户</a>
+            <a href="#" role="menuitem">通知首选项</a>
+            <a href="#" role="menuitem">登录设置</a>
+            <a href="#" role="menuitem">退货设置</a>
+            <a href="#" role="menuitem">礼品选项</a>
+            <a href="#" role="menuitem">"配送设置"</a>
+            <a href="#" role="menuitem">税务设置</a>
+            <a href="#" role="menuitem">用户权限</a>
+            <a href="#" role="menuitem">您的信息和政策</a>
+            <a href="#" role="menuitem">亚马逊物流</a>
+            <a href="#" class="home-settings-logout" role="menuitem">退出</a>
+          </div>
+        </div>
+        <button type="button" class="home-lang-btn" title="语言">
+          <span>ZH</span>
+          <span class="home-lang-caret">▾</span>
+        </button>
+        <a href="#" class="home-help-link">帮助</a>
+      </div>
+    </div>
+
+    <div class="home-subnav-wrap">
+      <nav class="home-subnav" aria-label="快捷导航">
+        <a href="index.html" class="home-subnav-home" title="首页" aria-label="首页">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 3l9 8h-3v9H6v-9H3l9-8z"/></svg>
+        </a>
+        <a href="#">添加商品</a>
+        <a href="inventory.html" class="is-current">管理所有库存</a>
+        <a href="#">批量上传商品</a>
+        <a href="#">管理库存</a>
+        <a href="#">补货</a>
+        <a href="#">估算运费</a>
+        <a href="#">广告活动管理</a>
+        <a href="#">VINE</a>
+        <a href="#">资料</a>
+        <a href="#">A+ 商品内容管理</a>
+        <a href="#">推广视频</a>
+        <a href="#">品牌推广</a>
+        <a href="#">Voice of the Customer</a>
+        <a href="#">卖家绩效管理</a>
+        <a href="#">管理订单</a>
+        <a href="#">管理亚马逊物流货件和库存</a>
+        <a href="#">退货分析</a>
+        <a href="#">报表</a>
+        <a href="#">Upload Images</a>
+        <a href="#">上传并管理视频</a>
+        <a href="#">财务</a>
+        <a href="#">付款概览</a>
+        <a href="#">管理 SAFE-T 索赔</a>
+        <a href="#">亚马逊增值税计算服务</a>
+        <a href="#">Customer Reviews</a>
+        <a href="#">卖家帮助</a>
+        <a href="#">管理案例</a>
+        <a href="#">品牌注册</a>
+      </nav>
+      <button type="button" class="home-subnav-edit">编辑</button>
+    </div>
+  </header>
+
+  <main class="inv-main">
+    <div class="inv-title-row">
+      <div class="inv-title-block">
+        <h1>管理所有库存</h1>
+        <div class="inv-title-links">
+          <a href="#">了解更多信息</a>
+          <a href="#">查看商品信息</a>
+          <a href="#">提供反馈</a>
+        </div>
+      </div>
+      <div class="inv-actions">
+        <button type="button" class="inv-btn">添加一个变体</button>
+        <button type="button" class="inv-btn inv-btn-dark">添加新商品</button>
+      </div>
+    </div>
+
+    <div class="inv-tabs" role="tablist">
+      <button type="button" class="inv-tab active">所有商品 <span class="count">(43)</span></button>
+      <button type="button" class="inv-tab">正在销售 <span class="count">(32)</span></button>
+      <button type="button" class="inv-tab">禁止显示 <span class="count">(11)</span></button>
+      <button type="button" class="inv-tab">没有商品信息 <span class="count">(0)</span></button>
+      <button type="button" class="inv-tab">全量商品信息记录</button>
+    </div>
+
+    <div class="inv-subfilters">
+      <a href="#">错误修正</a>
+      <a href="#">低库存 (43)</a>
+      <a href="#">缺货</a>
+      <a href="#">滞销</a>
+      <a href="#">修复商品</a>
+    </div>
+
+    <div class="inv-filter-bar">
+      <select aria-label="搜索类型">
+        <option>搜索</option>
+        <option>SKU</option>
+        <option>ASIN</option>
+        <option>商品名称</option>
+      </select>
+      <input type="text" class="inv-filter-search" placeholder="搜索 SKU, 商品名称(标题), ISBN, ASIN, UPC/EAN">
+      <select aria-label="商品状态"><option>当前商品状态</option><option>所有商品结果</option></select>
+      <select aria-label="全部"><option>全部</option></select>
+      <button type="button" class="inv-filter-funnel">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 6h16M6 12h12M8 18h8"/></svg>
+        筛选条件
+      </button>
+      <button type="button" class="inv-table-prefs" title="首选项" aria-label="表格设置">⚙</button>
+    </div>
+
+    <div class="inv-table-wrap">
+      <table class="inv-table inv-table-product">
+        <thead>
+          <tr>
+            <th class="col-select"><input type="checkbox" aria-label="全选"></th>
+            <th class="col-status"><div class="th-main">商品状态</div><div class="th-sub">下一步</div></th>
+            <th class="col-detail"><div class="th-main">商品详情</div><div class="th-sub">图片、商品名称、ASIN 和 SKU</div></th>
+            <th class="col-sales"><div class="th-main">销量 <span class="th-info">ⓘ</span></div><div class="th-sub">最近 30 天</div></th>
+            <th class="col-inventory"><div class="th-main">库存</div><div class="th-sub">配送方式: 全部</div></th>
+            <th class="col-price"><div class="th-main">当前最低价格 + 运费</div><div class="th-sub">定价分析</div></th>
+            <th class="col-fees"><div class="th-main">预计费用</div><div class="th-sub">按每件售出商品计算</div></th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td class="col-select"><input type="checkbox"><button type="button" class="inv-star-btn" title="收藏">☆</button></td>
+            <td class="col-status">
+              <div class="inv-status-badge inv-status-active">在售</div>
+              <a href="#" class="inv-cell-link">查看商品信息</a>
+              <div class="inv-status-dates"><span>2020年4月28日 03:51</span><span>2020年4月11日 11:28</span></div>
+            </td>
+            <td class="col-detail">
+              <div class="inv-product-cell">
+                <img src="images/product-headset-white.svg" alt="SCOMERS 无线耳机" class="inv-product-img" width="56" height="56">
+                <div class="inv-product-body">
+                  <a href="#" class="inv-product-title">SCOMERS Kabellose Kopfhörer Sport mit Mikrofon Bluetooth Kopfhörer Ohr Für...</a>
+                  <div class="inv-product-meta">
+                    <div><span class="lbl">ASIN: </span><a class="inv-editable-link" href="https://www.amazon.de/dp/B008NVYIQU">B008NVYIQU</a></div>
+                    <div><span class="lbl">SKU: </span><a class="inv-editable-link" href="inventory.html?sku=gold-white-411">gold-white-411</a></div>
+                    <div><span class="lbl">FNSKU: </span> X0009B9401</div>
+                    <div><span class="lbl">状况: </span> 新品</div>
+                  </div>
+                  <button type="button" class="inv-variant-btn">1 个变体 ▾</button>
+                </div>
+              </div>
+            </td>
+            <td class="col-sales">
+              <div class="inv-kv"><span>销售额</span><em>—</em></div>
+              <div class="inv-kv"><span>已售单位</span><em>—</em></div>
+              <div class="inv-kv"><span>待定单位</span><em>—</em></div>
+            </td>
+            <td class="col-inventory">
+              <div class="inv-kv"><span>可用: 商品详情页</span><a href="#" class="inv-num-link">0</a></div>
+              <div class="inv-kv"><span>入库</span><a href="#" class="inv-num-link">+100</a></div>
+              <div class="inv-kv"><span>不可售</span><a href="#" class="inv-num-link">0</a></div>
+              <div class="inv-kv"><span>预留</span><a href="#" class="inv-num-link">0</a></div>
+              <a href="#" class="inv-cell-link inv-cell-link-sm">查看各个</a>
+            </td>
+            <td class="col-price">
+              <div class="inv-price-row"><span class="inv-price-lbl">价格</span><div class="inv-price-input-wrap"><span class="inv-currency">EUR</span><input type="text" class="inv-price-input" value="65.00"></div></div>
+              <div class="inv-price-row inv-price-ship"><span class="inv-price-lbl">运费</span><span>+ 0.00</span></div>
+              <div class="inv-price-flag inv-price-ok">✓ 最低价组合</div>
+              <div class="inv-price-flag inv-price-warn">⚠ 建议最低价格</div>
+              <a href="#" class="inv-cell-link inv-cell-link-sm">查看定价</a>
+            </td>
+            <td class="col-fees">
+              <div class="inv-fee-row"><span class="inv-fee-lbl">费用额</span><strong class="inv-fee-val">€13.63</strong></div>
+              <div class="inv-fee-sub">亚马逊物流代发</div>
+              <a href="#" class="inv-cell-link inv-cell-link-sm">计算收入</a>
+              <button type="button" class="inv-edit-btn">编辑 ▾</button>
+            </td>
+          </tr>
+          <tr>
+            <td class="col-select"><input type="checkbox"><button type="button" class="inv-star-btn inv-star-on">★</button></td>
+            <td class="col-status">
+              <div class="inv-status-badge inv-status-out">缺货</div>
+              <a href="#" class="inv-cell-link">补货</a>
+              <div class="inv-status-dates"><span>2024年3月15日 09:20</span></div>
+            </td>
+            <td class="col-detail">
+              <div class="inv-product-cell">
+                <img src="images/product-headset-grey.svg" alt="VOGEK 无线耳机" class="inv-product-img" width="56" height="56">
+                <div class="inv-product-body">
+                  <a href="#" class="inv-product-title">VOGEK Bluetooth Kopfhörer Kabellos In Ear Sport Headset mit Mikrofon...</a>
+                  <div class="inv-product-meta">
+                    <div><span class="lbl">ASIN: </span><a class="inv-editable-link" href="https://www.amazon.de/dp/B00WVYLOG">B00WVYLOG</a></div>
+                    <div><span class="lbl">SKU: </span><a class="inv-editable-link" href="inventory.html?sku=HK-K01-Grey-M11">HK-K01-Grey-M11</a></div>
+                    <div><span class="lbl">FNSKU: </span> X0026NWK01</div>
+                    <div><span class="lbl">状况: </span> 新品</div>
+                  </div>
+                  <button type="button" class="inv-variant-btn">2 个变体 ▾</button>
+                </div>
+              </div>
+            </td>
+            <td class="col-sales">
+              <div class="inv-kv"><span>销售额</span><em>€128.50</em></div>
+              <div class="inv-kv"><span>已售单位</span><em>12</em></div>
+              <div class="inv-kv"><span>待定单位</span><em>2</em></div>
+            </td>
+            <td class="col-inventory">
+              <div class="inv-kv"><span>可用: 商品详情页</span><a href="#" class="inv-num-link inv-num-warn">0</a></div>
+              <div class="inv-kv"><span>入库</span><a href="#" class="inv-num-link">+50</a></div>
+              <div class="inv-kv"><span>不可售</span><a href="#" class="inv-num-link">0</a></div>
+              <div class="inv-kv"><span>预留</span><a href="#" class="inv-num-link">3</a></div>
+              <a href="#" class="inv-cell-link inv-cell-link-sm">查看各个</a>
+            </td>
+            <td class="col-price">
+              <div class="inv-price-row"><span class="inv-price-lbl">价格</span><div class="inv-price-input-wrap"><span class="inv-currency">EUR</span><input type="text" class="inv-price-input" value="9.99"></div></div>
+              <div class="inv-price-row inv-price-ship"><span class="inv-price-lbl">运费</span><span>+ 0.00</span></div>
+              <div class="inv-price-flag inv-price-warn">⚠ 建议最低价格</div>
+              <a href="#" class="inv-cell-link inv-cell-link-sm">查看定价</a>
+            </td>
+            <td class="col-fees">
+              <div class="inv-fee-row"><span class="inv-fee-lbl">费用额</span><strong class="inv-fee-val">€2.41</strong></div>
+              <div class="inv-fee-sub">亚马逊物流代发</div>
+              <a href="#" class="inv-cell-link inv-cell-link-sm">计算收入</a>
+              <button type="button" class="inv-edit-btn">编辑 ▾</button>
+            </td>
+          </tr>
+          <tr>
+            <td class="col-select"><input type="checkbox"><button type="button" class="inv-star-btn">☆</button></td>
+            <td class="col-status">
+              <div class="inv-status-badge inv-status-inactive">非活动</div>
+              <a href="#" class="inv-cell-link">修复商品信息</a>
+              <div class="inv-status-dates"><span>2023年11月2日 14:05</span></div>
+            </td>
+            <td class="col-detail">
+              <div class="inv-product-cell">
+                <img src="images/product-headset-muted.svg" alt="商品图片" class="inv-product-img inv-product-img-muted" width="56" height="56">
+                <div class="inv-product-body">
+                  <a href="#" class="inv-product-title">Sample Product Title for Inactive Listing...</a>
+                  <div class="inv-product-meta">
+                    <div><span class="lbl">ASIN: </span><a class="inv-editable-link" href="#">B0XXXXXX01</a></div>
+                    <div><span class="lbl">SKU: </span><a class="inv-editable-link" href="#">SAMPLE-SKU-01</a></div>
+                    <div><span class="lbl">状况: </span> 新品</div>
+                  </div>
+                </div>
+              </div>
+            </td>
+            <td class="col-sales">
+              <div class="inv-kv"><span>销售额</span><em>—</em></div>
+              <div class="inv-kv"><span>已售单位</span><em>—</em></div>
+              <div class="inv-kv"><span>待定单位</span><em>—</em></div>
+            </td>
+            <td class="col-inventory">
+              <div class="inv-kv"><span>可用</span><a href="#" class="inv-num-link">0</a></div>
+              <div class="inv-kv"><span>入库</span><a href="#" class="inv-num-link">0</a></div>
+            </td>
+            <td class="col-price">
+              <div class="inv-price-row"><span class="inv-price-lbl">价格</span><div class="inv-price-input-wrap"><span class="inv-currency">EUR</span><input type="text" class="inv-price-input" value="—" disabled></div></div>
+            </td>
+            <td class="col-fees">
+              <div class="inv-fee-row"><span class="inv-fee-lbl">费用额</span><strong class="inv-fee-val">—</strong></div>
+              <button type="button" class="inv-edit-btn">编辑 ▾</button>
+            </td>
+          </tr>
+          <tr>
+            <td class="col-select"><input type="checkbox"><button type="button" class="inv-star-btn">☆</button></td>
+            <td class="col-status">
+              <div class="inv-status-badge inv-status-active">在售</div>
+              <a href="#" class="inv-cell-link">查看商品信息</a>
+              <div class="inv-status-dates"><span>2024年1月8日 16:42</span><span>2023年12月20日 08:15</span></div>
+            </td>
+            <td class="col-detail">
+              <div class="inv-product-cell">
+                <img src="images/product-headset-white.svg" alt="SoundPro 蓝牙耳机" class="inv-product-img" width="56" height="56">
+                <div class="inv-product-body">
+                  <a href="#" class="inv-product-title">SoundPro True Wireless Earbuds mit Noise Cancelling, IPX7 Wasserdicht...</a>
+                  <div class="inv-product-meta">
+                    <div><span class="lbl">ASIN: </span><a class="inv-editable-link" href="https://www.amazon.de/dp/B01N5SPWLC">B01N5SPWLC</a></div>
+                    <div><span class="lbl">SKU: </span><a class="inv-editable-link" href="inventory.html?sku=sp-tw-black-002">sp-tw-black-002</a></div>
+                    <div><span class="lbl">FNSKU: </span> X0012K8M92</div>
+                    <div><span class="lbl">状况: </span> 新品</div>
+                  </div>
+                  <button type="button" class="inv-variant-btn">3 个变体 ▾</button>
+                </div>
+              </div>
+            </td>
+            <td class="col-sales">
+              <div class="inv-kv"><span>销售额</span><em>€2,340.00</em></div>
+              <div class="inv-kv"><span>已售单位</span><em>156</em></div>
+              <div class="inv-kv"><span>待定单位</span><em>8</em></div>
+            </td>
+            <td class="col-inventory">
+              <div class="inv-kv"><span>可用: 商品详情页</span><a href="#" class="inv-num-link">428</a></div>
+              <div class="inv-kv"><span>入库</span><a href="#" class="inv-num-link">+200</a></div>
+              <div class="inv-kv"><span>不可售</span><a href="#" class="inv-num-link">2</a></div>
+              <div class="inv-kv"><span>预留</span><a href="#" class="inv-num-link">15</a></div>
+              <a href="#" class="inv-cell-link inv-cell-link-sm">查看各个</a>
+            </td>
+            <td class="col-price">
+              <div class="inv-price-row"><span class="inv-price-lbl">价格</span><div class="inv-price-input-wrap"><span class="inv-currency">EUR</span><input type="text" class="inv-price-input" value="15.99"></div></div>
+              <div class="inv-price-row inv-price-ship"><span class="inv-price-lbl">运费</span><span>+ 0.00</span></div>
+              <div class="inv-price-flag inv-price-ok">✓ 最低价组合</div>
+              <a href="#" class="inv-cell-link inv-cell-link-sm">查看定价</a>
+            </td>
+            <td class="col-fees">
+              <div class="inv-fee-row"><span class="inv-fee-lbl">费用额</span><strong class="inv-fee-val">€4.87</strong></div>
+              <div class="inv-fee-sub">亚马逊物流代发</div>
+              <a href="#" class="inv-cell-link inv-cell-link-sm">计算收入</a>
+              <button type="button" class="inv-edit-btn">编辑 ▾</button>
+            </td>
+          </tr>
+          <tr>
+            <td class="col-select"><input type="checkbox"><button type="button" class="inv-star-btn inv-star-on">★</button></td>
+            <td class="col-status">
+              <div class="inv-status-badge inv-status-active">在售</div>
+              <a href="#" class="inv-cell-link">查看商品信息</a>
+              <div class="inv-status-dates"><span>2023年9月3日 11:20</span></div>
+            </td>
+            <td class="col-detail">
+              <div class="inv-product-cell">
+                <img src="images/product-headset-grey.svg" alt="MaxBass 头戴耳机" class="inv-product-img" width="56" height="56">
+                <div class="inv-product-body">
+                  <a href="#" class="inv-product-title">MaxBass Over-Ear Kopfhörer mit Kabel, Studio Monitor Headphones...</a>
+                  <div class="inv-product-meta">
+                    <div><span class="lbl">ASIN: </span><a class="inv-editable-link" href="https://www.amazon.de/dp/B07FZ8S74R">B07FZ8S74R</a></div>
+                    <div><span class="lbl">SKU: </span><a class="inv-editable-link" href="inventory.html?sku=mb-oe-silver-88">mb-oe-silver-88</a></div>
+                    <div><span class="lbl">FNSKU: </span> X0034P7R21</div>
+                    <div><span class="lbl">状况: </span> 新品</div>
+                  </div>
+                </div>
+              </div>
+            </td>
+            <td class="col-sales">
+              <div class="inv-kv"><span>销售额</span><em>€890.40</em></div>
+              <div class="inv-kv"><span>已售单位</span><em>48</em></div>
+              <div class="inv-kv"><span>待定单位</span><em>0</em></div>
+            </td>
+            <td class="col-inventory">
+              <div class="inv-kv"><span>可用: 商品详情页</span><a href="#" class="inv-num-link">112</a></div>
+              <div class="inv-kv"><span>入库</span><a href="#" class="inv-num-link">+80</a></div>
+              <div class="inv-kv"><span>不可售</span><a href="#" class="inv-num-link">0</a></div>
+              <div class="inv-kv"><span>预留</span><a href="#" class="inv-num-link">5</a></div>
+              <a href="#" class="inv-cell-link inv-cell-link-sm">查看各个</a>
+            </td>
+            <td class="col-price">
+              <div class="inv-price-row"><span class="inv-price-lbl">价格</span><div class="inv-price-input-wrap"><span class="inv-currency">EUR</span><input type="text" class="inv-price-input" value="18.55"></div></div>
+              <div class="inv-price-row inv-price-ship"><span class="inv-price-lbl">运费</span><span>+ 2.99</span></div>
+              <div class="inv-price-flag inv-price-warn">⚠ 建议最低价格</div>
+              <a href="#" class="inv-cell-link inv-cell-link-sm">查看定价</a>
+            </td>
+            <td class="col-fees">
+              <div class="inv-fee-row"><span class="inv-fee-lbl">费用额</span><strong class="inv-fee-val">€5.12</strong></div>
+              <div class="inv-fee-sub">亚马逊物流代发</div>
+              <a href="#" class="inv-cell-link inv-cell-link-sm">计算收入</a>
+              <button type="button" class="inv-edit-btn">编辑 ▾</button>
+            </td>
+          </tr>
+          <tr>
+            <td class="col-select"><input type="checkbox"><button type="button" class="inv-star-btn">☆</button></td>
+            <td class="col-status">
+              <div class="inv-status-badge inv-status-out">缺货</div>
+              <a href="#" class="inv-cell-link">补货</a>
+              <div class="inv-status-dates"><span>2024年5月22日 07:33</span></div>
+            </td>
+            <td class="col-detail">
+              <div class="inv-product-cell">
+                <img src="images/product-headset-muted.svg" alt="AeroFit 运动耳机" class="inv-product-img inv-product-img-muted" width="56" height="56">
+                <div class="inv-product-body">
+                  <a href="#" class="inv-product-title">AeroFit Sport Wireless Earbuds, Running Headphones with Ear Hooks...</a>
+                  <div class="inv-product-meta">
+                    <div><span class="lbl">ASIN: </span><a class="inv-editable-link" href="https://www.amazon.de/dp/B09GXYZ123">B09GXYZ123</a></div>
+                    <div><span class="lbl">SKU: </span><a class="inv-editable-link" href="inventory.html?sku=af-sport-red-07">af-sport-red-07</a></div>
+                    <div><span class="lbl">FNSKU: </span> X0045T9K88</div>
+                    <div><span class="lbl">状况: </span> 新品</div>
+                  </div>
+                  <button type="button" class="inv-variant-btn">4 个变体 ▾</button>
+                </div>
+              </div>
+            </td>
+            <td class="col-sales">
+              <div class="inv-kv"><span>销售额</span><em>€456.20</em></div>
+              <div class="inv-kv"><span>已售单位</span><em>38</em></div>
+              <div class="inv-kv"><span>待定单位</span><em>6</em></div>
+            </td>
+            <td class="col-inventory">
+              <div class="inv-kv"><span>可用: 商品详情页</span><a href="#" class="inv-num-link inv-num-warn">0</a></div>
+              <div class="inv-kv"><span>入库</span><a href="#" class="inv-num-link">+120</a></div>
+              <div class="inv-kv"><span>不可售</span><a href="#" class="inv-num-link">1</a></div>
+              <div class="inv-kv"><span>预留</span><a href="#" class="inv-num-link">0</a></div>
+              <a href="#" class="inv-cell-link inv-cell-link-sm">查看各个</a>
+            </td>
+            <td class="col-price">
+              <div class="inv-price-row"><span class="inv-price-lbl">价格</span><div class="inv-price-input-wrap"><span class="inv-currency">EUR</span><input type="text" class="inv-price-input" value="11.99"></div></div>
+              <div class="inv-price-row inv-price-ship"><span class="inv-price-lbl">运费</span><span>+ 0.00</span></div>
+              <div class="inv-price-flag inv-price-warn">⚠ 建议最低价格</div>
+              <a href="#" class="inv-cell-link inv-cell-link-sm">查看定价</a>
+            </td>
+            <td class="col-fees">
+              <div class="inv-fee-row"><span class="inv-fee-lbl">费用额</span><strong class="inv-fee-val">€3.28</strong></div>
+              <div class="inv-fee-sub">亚马逊物流代发</div>
+              <a href="#" class="inv-cell-link inv-cell-link-sm">计算收入</a>
+              <button type="button" class="inv-edit-btn">编辑 ▾</button>
+            </td>
+          </tr>
+          <tr>
+            <td class="col-select"><input type="checkbox"><button type="button" class="inv-star-btn">☆</button></td>
+            <td class="col-status">
+              <div class="inv-status-badge inv-status-active">在售</div>
+              <a href="#" class="inv-cell-link">查看商品信息</a>
+              <div class="inv-status-dates"><span>2022年6月17日 22:08</span><span>2022年5月30日 13:44</span></div>
+            </td>
+            <td class="col-detail">
+              <div class="inv-product-cell">
+                <img src="images/product-headset-white.svg" alt="ClearVoice 通话耳机" class="inv-product-img" width="56" height="56">
+                <div class="inv-product-body">
+                  <a href="#" class="inv-product-title">ClearVoice USB Headset mit Mikrofon für PC, Büro Telefon Headset...</a>
+                  <div class="inv-product-meta">
+                    <div><span class="lbl">ASIN: </span><a class="inv-editable-link" href="https://www.amazon.de/dp/B08LMN4567">B08LMN4567</a></div>
+                    <div><span class="lbl">SKU: </span><a class="inv-editable-link" href="inventory.html?sku=cv-usb-black-01">cv-usb-black-01</a></div>
+                    <div><span class="lbl">FNSKU: </span> X0056U2P33</div>
+                    <div><span class="lbl">状况: </span> 新品</div>
+                  </div>
+                </div>
+              </div>
+            </td>
+            <td class="col-sales">
+              <div class="inv-kv"><span>销售额</span><em>€1,024.80</em></div>
+              <div class="inv-kv"><span>已售单位</span><em>64</em></div>
+              <div class="inv-kv"><span>待定单位</span><em>3</em></div>
+            </td>
+            <td class="col-inventory">
+              <div class="inv-kv"><span>可用: 商品详情页</span><a href="#" class="inv-num-link">256</a></div>
+              <div class="inv-kv"><span>入库</span><a href="#" class="inv-num-link">0</a></div>
+              <div class="inv-kv"><span>不可售</span><a href="#" class="inv-num-link">0</a></div>
+              <div class="inv-kv"><span>预留</span><a href="#" class="inv-num-link">8</a></div>
+              <a href="#" class="inv-cell-link inv-cell-link-sm">查看各个</a>
+            </td>
+            <td class="col-price">
+              <div class="inv-price-row"><span class="inv-price-lbl">价格</span><div class="inv-price-input-wrap"><span class="inv-currency">EUR</span><input type="text" class="inv-price-input" value="15.99"></div></div>
+              <div class="inv-price-row inv-price-ship"><span class="inv-price-lbl">运费</span><span>+ 0.00</span></div>
+              <div class="inv-price-flag inv-price-ok">✓ 最低价组合</div>
+              <a href="#" class="inv-cell-link inv-cell-link-sm">查看定价</a>
+            </td>
+            <td class="col-fees">
+              <div class="inv-fee-row"><span class="inv-fee-lbl">费用额</span><strong class="inv-fee-val">€4.95</strong></div>
+              <div class="inv-fee-sub">亚马逊物流代发</div>
+              <a href="#" class="inv-cell-link inv-cell-link-sm">计算收入</a>
+              <button type="button" class="inv-edit-btn">编辑 ▾</button>
+            </td>
+          </tr>
+          <tr>
+            <td class="col-select"><input type="checkbox"><button type="button" class="inv-star-btn">☆</button></td>
+            <td class="col-status">
+              <div class="inv-status-badge inv-status-inactive">非活动</div>
+              <a href="#" class="inv-cell-link">修复商品信息</a>
+              <div class="inv-status-dates"><span>2024年2月14日 09:55</span></div>
+            </td>
+            <td class="col-detail">
+              <div class="inv-product-cell">
+                <img src="images/product-headset-grey.svg" alt="RetroBeat 复古耳机" class="inv-product-img" width="56" height="56">
+                <div class="inv-product-body">
+                  <a href="#" class="inv-product-title">RetroBeat Vintage On-Ear Kopfhörer, Klassisches Design mit Modernem Sound...</a>
+                  <div class="inv-product-meta">
+                    <div><span class="lbl">ASIN: </span><a class="inv-editable-link" href="https://www.amazon.de/dp/B0C2RETRO1">B0C2RETRO1</a></div>
+                    <div><span class="lbl">SKU: </span><a class="inv-editable-link" href="inventory.html?sku=rb-vintage-brown">rb-vintage-brown</a></div>
+                    <div><span class="lbl">状况: </span> 新品</div>
+                  </div>
+                </div>
+              </div>
+            </td>
+            <td class="col-sales">
+              <div class="inv-kv"><span>销售额</span><em>—</em></div>
+              <div class="inv-kv"><span>已售单位</span><em>—</em></div>
+              <div class="inv-kv"><span>待定单位</span><em>—</em></div>
+            </td>
+            <td class="col-inventory">
+              <div class="inv-kv"><span>可用</span><a href="#" class="inv-num-link">0</a></div>
+              <div class="inv-kv"><span>入库</span><a href="#" class="inv-num-link">0</a></div>
+            </td>
+            <td class="col-price">
+              <div class="inv-price-row"><span class="inv-price-lbl">价格</span><div class="inv-price-input-wrap"><span class="inv-currency">EUR</span><input type="text" class="inv-price-input" value="—" disabled></div></div>
+            </td>
+            <td class="col-fees">
+              <div class="inv-fee-row"><span class="inv-fee-lbl">费用额</span><strong class="inv-fee-val">—</strong></div>
+              <button type="button" class="inv-edit-btn">编辑 ▾</button>
+            </td>
+          </tr>
+          <tr>
+            <td class="col-select"><input type="checkbox"><button type="button" class="inv-star-btn">☆</button></td>
+            <td class="col-status">
+              <div class="inv-status-badge inv-status-active">在售</div>
+              <a href="#" class="inv-cell-link">查看商品信息</a>
+              <div class="inv-status-dates"><span>2023年7月29日 18:11</span></div>
+            </td>
+            <td class="col-detail">
+              <div class="inv-product-cell">
+                <img src="images/product-headset-muted.svg" alt="KidsSafe 儿童耳机" class="inv-product-img" width="56" height="56">
+                <div class="inv-product-body">
+                  <a href="#" class="inv-product-title">KidsSafe Kinder Kopfhörer mit Lautstärkebegrenzung, Faltbar Over-Ear...</a>
+                  <div class="inv-product-meta">
+                    <div><span class="lbl">ASIN: </span><a class="inv-editable-link" href="https://www.amazon.de/dp/B0D3KIDS88">B0D3KIDS88</a></div>
+                    <div><span class="lbl">SKU: </span><a class="inv-editable-link" href="inventory.html?sku=ks-kids-pink-12">ks-kids-pink-12</a></div>
+                    <div><span class="lbl">FNSKU: </span> X0067W1Q55</div>
+                    <div><span class="lbl">状况: </span> 新品</div>
+                  </div>
+                  <button type="button" class="inv-variant-btn">2 个变体 ▾</button>
+                </div>
+              </div>
+            </td>
+            <td class="col-sales">
+              <div class="inv-kv"><span>销售额</span><em>€672.30</em></div>
+              <div class="inv-kv"><span>已售单位</span><em>42</em></div>
+              <div class="inv-kv"><span>待定单位</span><em>1</em></div>
+            </td>
+            <td class="col-inventory">
+              <div class="inv-kv"><span>可用: 商品详情页</span><a href="#" class="inv-num-link">89</a></div>
+              <div class="inv-kv"><span>入库</span><a href="#" class="inv-num-link">+60</a></div>
+              <div class="inv-kv"><span>不可售</span><a href="#" class="inv-num-link">0</a></div>
+              <div class="inv-kv"><span>预留</span><a href="#" class="inv-num-link">2</a></div>
+              <a href="#" class="inv-cell-link inv-cell-link-sm">查看各个</a>
+            </td>
+            <td class="col-price">
+              <div class="inv-price-row"><span class="inv-price-lbl">价格</span><div class="inv-price-input-wrap"><span class="inv-currency">EUR</span><input type="text" class="inv-price-input" value="16.99"></div></div>
+              <div class="inv-price-row inv-price-ship"><span class="inv-price-lbl">运费</span><span>+ 0.00</span></div>
+              <div class="inv-price-flag inv-price-ok">✓ 最低价组合</div>
+              <a href="#" class="inv-cell-link inv-cell-link-sm">查看定价</a>
+            </td>
+            <td class="col-fees">
+              <div class="inv-fee-row"><span class="inv-fee-lbl">费用额</span><strong class="inv-fee-val">€5.34</strong></div>
+              <div class="inv-fee-sub">亚马逊物流代发</div>
+              <a href="#" class="inv-cell-link inv-cell-link-sm">计算收入</a>
+              <button type="button" class="inv-edit-btn">编辑 ▾</button>
+            </td>
+          </tr>
+          <tr>
+            <td class="col-select"><input type="checkbox"><button type="button" class="inv-star-btn">☆</button></td>
+            <td class="col-status">
+              <div class="inv-status-badge inv-status-out">缺货</div>
+              <a href="#" class="inv-cell-link">补货</a>
+              <div class="inv-status-dates"><span>2024年6月1日 04:18</span></div>
+            </td>
+            <td class="col-detail">
+              <div class="inv-product-cell">
+                <img src="images/product-headset-white.svg" alt="NightBuds 睡眠耳机" class="inv-product-img" width="56" height="56">
+                <div class="inv-product-body">
+                  <a href="#" class="inv-product-title">NightBuds Sleep Earbuds, Ultra-Soft Silicone In-Ear für Seitenschläfer...</a>
+                  <div class="inv-product-meta">
+                    <div><span class="lbl">ASIN: </span><a class="inv-editable-link" href="https://www.amazon.de/dp/B0E4SLEEP9">B0E4SLEEP9</a></div>
+                    <div><span class="lbl">SKU: </span><a class="inv-editable-link" href="inventory.html?sku=nb-sleep-white">nb-sleep-white</a></div>
+                    <div><span class="lbl">FNSKU: </span> X0078V3R66</div>
+                    <div><span class="lbl">状况: </span> 新品</div>
+                  </div>
+                </div>
+              </div>
+            </td>
+            <td class="col-sales">
+              <div class="inv-kv"><span>销售额</span><em>€312.00</em></div>
+              <div class="inv-kv"><span>已售单位</span><em>24</em></div>
+              <div class="inv-kv"><span>待定单位</span><em>4</em></div>
+            </td>
+            <td class="col-inventory">
+              <div class="inv-kv"><span>可用: 商品详情页</span><a href="#" class="inv-num-link inv-num-warn">0</a></div>
+              <div class="inv-kv"><span>入库</span><a href="#" class="inv-num-link">+75</a></div>
+              <div class="inv-kv"><span>不可售</span><a href="#" class="inv-num-link">0</a></div>
+              <div class="inv-kv"><span>预留</span><a href="#" class="inv-num-link">1</a></div>
+              <a href="#" class="inv-cell-link inv-cell-link-sm">查看各个</a>
+            </td>
+            <td class="col-price">
+              <div class="inv-price-row"><span class="inv-price-lbl">价格</span><div class="inv-price-input-wrap"><span class="inv-currency">EUR</span><input type="text" class="inv-price-input" value="13.00"></div></div>
+              <div class="inv-price-row inv-price-ship"><span class="inv-price-lbl">运费</span><span>+ 0.00</span></div>
+              <div class="inv-price-flag inv-price-warn">⚠ 建议最低价格</div>
+              <a href="#" class="inv-cell-link inv-cell-link-sm">查看定价</a>
+            </td>
+            <td class="col-fees">
+              <div class="inv-fee-row"><span class="inv-fee-lbl">费用额</span><strong class="inv-fee-val">€3.95</strong></div>
+              <div class="inv-fee-sub">亚马逊物流代发</div>
+              <a href="#" class="inv-cell-link inv-cell-link-sm">计算收入</a>
+              <button type="button" class="inv-edit-btn">编辑 ▾</button>
+            </td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="inv-pagination">
+      <span>每页 25 个结果</span>
+      <div class="inv-pagination-center">
+        <button type="button" class="inv-page-btn" disabled aria-label="上一页">‹</button>
+        <span>1 页，共 1 页</span>
+        <button type="button" class="inv-page-btn" disabled aria-label="下一页">›</button>
+      </div>
+      <select aria-label="每页条数">
+        <option>每页显示 250 个结果</option>
+        <option>每页显示 25 个结果</option>
+        <option>每页显示 50 个结果</option>
+      </select>
+    </div>
+  </main>
+
+  <footer class="inv-footer-links">
+    <a href="#">帮助</a>
+    <a href="#">联系我们</a>
+    <a href="#">中文(简体)</a>
+    <a href="#">下载卖家平台移动端应用</a>
+    <p style="margin-top:12px;">© 1999-2024, Amazon.com, Inc. or its affiliates</p>
+  </footer>
+  <div class="inv-cookie-bar">
+    我们使用 Cookie 和类似工具为您提供服务、了解客户如何使用服务，以便进行改进，并为您的购物体验投放广告（包括个性化广告）。
+    <a href="#">了解详情</a>
+  </div>
+
+  <script src="js/common.js"></script>
+</body>
+</html>

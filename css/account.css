@@ -1,0 +1,455 @@
+/* 账户信息页 */
+
+body.acct-page {
+  background: #f3f3f3;
+  font-family: "Amazon Ember", Arial, "PingFang SC", "Microsoft YaHei", sans-serif;
+  font-size: 13px;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.acct-layout {
+  display: flex;
+  align-items: stretch;
+  flex: 1;
+  width: 100%;
+  min-height: 0;
+}
+
+/* 左侧边栏 */
+.acct-sidebar {
+  width: 220px;
+  flex-shrink: 0;
+  background: #fafafa;
+  border-right: 1px solid #d5d9d9;
+  padding-top: 4px;
+}
+.acct-nav {
+  display: flex;
+  flex-direction: column;
+  margin: 0;
+  padding: 0;
+}
+.acct-nav a {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 11px 16px;
+  color: #0f1111;
+  text-decoration: none;
+  font-size: 13px;
+  line-height: 1.4;
+  background: transparent;
+  border-left: 3px solid transparent;
+}
+.acct-nav a:hover {
+  background: #f0f2f2;
+}
+.acct-nav a.active {
+  background: #e7f3f8;
+  border-left-color: #007185;
+  font-weight: 600;
+}
+.acct-nav-icon {
+  width: 16px;
+  height: 16px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  color: #232f3e;
+  flex-shrink: 0;
+}
+.acct-nav-icon svg {
+  display: block;
+}
+
+/* 主内容区 */
+.acct-content {
+  flex: 1;
+  min-width: 0;
+  background: #f3f3f3;
+  padding: 20px 24px 28px;
+}
+
+.acct-main {
+  display: grid;
+  grid-template-columns: minmax(0, 3fr) minmax(0, 2fr);
+  gap: 16px;
+  align-items: stretch;
+  width: 100%;
+}
+
+.acct-panel {
+  background: #fff;
+  border: 1px solid #d5d9d9;
+  border-radius: 4px;
+  padding: 24px 24px 24px;
+  box-shadow: none;
+  display: flex;
+  flex-direction: column;
+  min-height: 0;
+  height: 100%;
+}
+
+.acct-panel-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  min-height: 32px;
+  margin-bottom: 12px;
+  gap: 12px;
+  flex-shrink: 0;
+}
+.acct-panel-head h2 {
+  font-size: 22px;
+  font-weight: 700;
+  margin: 0;
+  color: #0f1111;
+  line-height: 1.25;
+}
+.acct-panel-head a {
+  color: #007185;
+  font-size: 13px;
+  text-decoration: none;
+  white-space: nowrap;
+}
+.acct-panel-head a:hover {
+  color: #c7511f;
+  text-decoration: underline;
+}
+.acct-panel-desc,
+.acct-store-desc {
+  margin: 0 0 16px;
+  color: #0f1111;
+  font-size: 13px;
+  line-height: 1.6;
+  flex-shrink: 0;
+}
+.acct-store-desc p {
+  margin: 0 0 10px;
+}
+.acct-store-desc p:last-child {
+  margin-bottom: 0;
+}
+.acct-store-desc a {
+  color: #007185;
+  text-decoration: none;
+}
+.acct-store-desc a:hover {
+  color: #c7511f;
+  text-decoration: underline;
+}
+
+/* 店铺状态表格 */
+.acct-panel-store .acct-table-wrap {
+  flex: 1;
+  overflow: auto;
+  border: 1px solid #d5d9d9;
+  border-radius: 2px;
+  min-height: 0;
+}
+.acct-status-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 13px;
+  table-layout: fixed;
+}
+.acct-status-table thead th {
+  background: #fff;
+  padding: 10px 14px;
+  text-align: left;
+  font-weight: 700;
+  border-bottom: 1px solid #d5d9d9;
+  font-size: 13px;
+  color: #0f1111;
+}
+.acct-col-region {
+  width: 58%;
+}
+.acct-col-status {
+  width: 42%;
+}
+.acct-help-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 16px;
+  height: 16px;
+  margin-left: 4px;
+  padding: 0;
+  border: 1px solid #888;
+  border-radius: 50%;
+  background: #fff;
+  color: #565959;
+  font-size: 11px;
+  line-height: 1;
+  cursor: pointer;
+  vertical-align: middle;
+}
+.acct-status-table tbody td {
+  padding: 10px 14px;
+  border-bottom: 1px solid #e7e7e7;
+  vertical-align: middle;
+  text-align: left;
+}
+.acct-status-table tbody tr:last-child td {
+  border-bottom: none;
+}
+.acct-region-row td {
+  background: #f0f2f2;
+  font-weight: 700;
+  font-size: 13px;
+  color: #0f1111;
+  padding: 9px 14px;
+  border-bottom: 1px solid #e7e7e7;
+}
+.acct-country {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: #0f1111;
+}
+.acct-flag {
+  display: block;
+  width: 24px;
+  height: 16px;
+  border: 1px solid #d5d9d9;
+  border-radius: 1px;
+  object-fit: cover;
+  flex-shrink: 0;
+}
+.acct-status-ok {
+  color: #008a00;
+  font-weight: 700;
+}
+.acct-status-off {
+  color: #a4341d;
+  font-weight: 700;
+}
+
+.acct-panel-services .acct-panel-desc {
+  margin-bottom: 16px;
+}
+
+/* 服务列表 */
+.acct-service-list {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  flex: 1;
+  min-height: 0;
+}
+.acct-service-row {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 12px 14px;
+  background: #f0f2f2;
+  border: 1px solid #e7e7e7;
+  border-radius: 4px;
+  text-decoration: none;
+  color: inherit;
+  cursor: pointer;
+  transition: background 0.15s, border-color 0.15s;
+}
+.acct-service-row:hover {
+  background: #e8ecec;
+  border-color: #d5d9d9;
+}
+.acct-service-body {
+  flex: 1;
+  min-width: 0;
+}
+.acct-service-title-row {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 4px;
+}
+.acct-service-title {
+  font-size: 14px;
+  font-weight: 700;
+  color: #0f1111;
+}
+.acct-service-badge {
+  display: inline-block;
+  padding: 2px 8px;
+  font-size: 11px;
+  font-weight: 600;
+  border-radius: 10px;
+  background: #d4edda;
+  color: #008a00;
+}
+.acct-service-badge-off {
+  background: #232f3e;
+  color: #fff;
+}
+.acct-service-sub {
+  font-size: 12px;
+  color: #565959;
+  line-height: 1.4;
+}
+.acct-service-action {
+  color: #007185;
+  font-size: 13px;
+  flex-shrink: 0;
+  white-space: nowrap;
+}
+.acct-service-row:hover .acct-service-action {
+  color: #c7511f;
+  text-decoration: underline;
+}
+
+.acct-footer {
+  background: #fff;
+  border-top: 1px solid #d5d9d9;
+  padding: 16px 24px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+  font-size: 12px;
+  color: #565959;
+  width: 100%;
+  margin-top: auto;
+}
+.acct-footer-left {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+.acct-footer-left select {
+  padding: 4px 8px;
+  font-size: 12px;
+  border: 1px solid #d5d9d9;
+  border-radius: 4px;
+}
+.acct-footer a {
+  color: #007185;
+  text-decoration: none;
+  margin-right: 12px;
+}
+.acct-footer a:hover {
+  color: #c7511f;
+  text-decoration: underline;
+}
+
+@media (max-width: 1100px) {
+  .acct-main {
+    grid-template-columns: 1fr;
+    min-height: 0;
+  }
+}
+
+@media (max-width: 768px) {
+  body.acct-page {
+    display: block;
+  }
+  .acct-layout {
+    flex-direction: column;
+  }
+  .acct-sidebar {
+    width: 100%;
+    border-right: none;
+    border-bottom: 1px solid #d5d9d9;
+  }
+  .acct-content {
+    padding: 12px 16px 20px;
+  }
+}
+
+/* 业务信息页 */
+.acct-content-single {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.biz-banner {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  padding: 12px 14px;
+  background: #e7f4ff;
+  border: 1px solid #b8daf7;
+  border-radius: 4px;
+  color: #0f1111;
+  font-size: 13px;
+  line-height: 1.55;
+}
+.biz-banner-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 18px;
+  height: 18px;
+  flex-shrink: 0;
+  border: 1px solid #007185;
+  border-radius: 50%;
+  color: #007185;
+  font-size: 12px;
+  font-weight: 700;
+  font-style: italic;
+  line-height: 1;
+  margin-top: 1px;
+}
+.biz-banner-text {
+  flex: 1;
+  margin: 0;
+}
+.biz-banner-close {
+  flex-shrink: 0;
+  width: 24px;
+  height: 24px;
+  padding: 0;
+  border: none;
+  background: transparent;
+  color: #565959;
+  font-size: 20px;
+  line-height: 1;
+  cursor: pointer;
+}
+.biz-banner-close:hover {
+  color: #0f1111;
+}
+
+.biz-panel {
+  background: #fff;
+  border: 1px solid #d5d9d9;
+  border-radius: 4px;
+  padding: 28px 32px 36px;
+  max-width: none;
+  width: 100%;
+}
+.biz-panel-title {
+  margin: 0 0 24px;
+  font-size: 22px;
+  font-weight: 700;
+  color: #0f1111;
+  line-height: 1.25;
+}
+.biz-link-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+.biz-link-list li {
+  margin: 0 0 16px;
+}
+.biz-link-list li:last-child {
+  margin-bottom: 0;
+}
+.biz-link-list a {
+  color: #007185;
+  font-size: 14px;
+  text-decoration: none;
+  line-height: 1.8;
+}
+.biz-link-list a:hover {
+  color: #c7511f;
+  text-decoration: underline;
+}

@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>卖家记号 - Amazon Seller Central</title>
+  <link rel="stylesheet" href="css/common.css">
+  <link rel="stylesheet" href="css/home.css">
+  <link rel="stylesheet" href="css/seller_token.css">
+</head>
+<body class="home-page st-page">
+  <header class="sc-header home-header">
+    <div class="home-header-top">
+      <div class="home-header-left">
+        <button type="button" class="home-hamburger" aria-label="菜单">
+          <span></span><span></span><span></span>
+        </button>
+        <a href="index.html" class="home-logo" aria-label="Seller Central">
+          <span class="home-logo-amazon">amazon</span>
+          <span class="home-logo-sc">seller central</span>
+          <span class="home-logo-region">europe</span>
+        </a>
+        <span class="home-header-divider" aria-hidden="true"></span>
+        <button type="button" class="home-market-select" title="选择商城">
+          <span class="home-market-text">ALIBABA | 德国</span>
+          <span class="home-market-caret">▾</span>
+        </button>
+      </div>
+
+      <div class="home-search">
+        <input type="text" class="home-search-input" placeholder="搜索" aria-label="搜索">
+        <button type="button" class="home-search-submit" aria-label="搜索">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.2"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5L21 21"/></svg>
+        </button>
+      </div>
+
+      <div class="home-header-right">
+        <label class="home-toggle-row">
+          <span class="home-toggle-switch"><span class="knob"></span></span>
+          <span class="home-toggle-label">新版卖家平台</span>
+        </label>
+        <button type="button" class="home-header-icon" title="新功能" aria-label="新功能">
+          <svg class="home-icon-sparkle" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M9 4.8 6.4 10.1 1.2 11.7l5.2 1.6L9 18.3l2.6-5 5.2-1.6-5.2-1.6L9 4.8z"/><path d="M18.1 3.6l-.62 1.38-1.38.62 1.38.62.62 1.38.62-1.38 1.38-.62-1.38-.62-.62-1.38z"/></svg>
+        </button>
+        <a href="#" class="home-header-icon" title="消息" aria-label="消息">
+          <svg class="home-icon-mail" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linejoin="round" aria-hidden="true"><rect x="4.25" y="6.75" width="15.5" height="11.5" rx="0.25"/><path d="M4.25 6.75 12 13.25l7.75-6.5"/></svg>
+        </a>
+        <div class="sc-dropdown-wrap home-settings-wrap">
+          <button type="button" class="home-header-icon home-settings-btn" id="settings-btn" title="设置" aria-label="设置" aria-expanded="false" aria-haspopup="true">
+            <svg class="home-icon-gear" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+              <path d="M12 15a3 3 0 100-6 3 3 0 000 6z"/>
+              <path d="M19.4 15a1.65 1.65 0 00.33 1.82l.06.06a2 2 0 01-2.83 2.83l-.06-.06a1.65 1.65 0 00-1.82-.33 1.65 1.65 0 00-1 1.51V21a2 2 0 01-4 0v-.09A1.65 1.65 0 009 19.4a1.65 1.65 0 00-1.82.33l-.06.06a2 2 0 01-2.83-2.83l.06-.06A1.65 1.65 0 004.68 15a1.65 1.65 0 00-1.51-1H3a2 2 0 010-4h.09A1.65 1.65 0 004.6 9a1.65 1.65 0 00-.33-1.82l-.06-.06a2 2 0 012.83-2.83l.06.06A1.65 1.65 0 009 4.68a1.65 1.65 0 001-1.51V3a2 2 0 014 0v.09a1.65 1.65 0 001 1.51 1.65 1.65 0 001.82-.33l.06-.06a2 2 0 012.83 2.83l-.06.06A1.65 1.65 0 0019.4 9a1.65 1.65 0 001.51 1H21a2 2 0 010 4h-.09a1.65 1.65 0 00-1.51 1z"/>
+            </svg>
+          </button>
+          <div class="sc-dropdown home-settings-menu" id="settings-menu" role="menu">
+            <a href="account_info.html" role="menuitem">账户信息</a>
+            <a href="#" role="menuitem">管理账户</a>
+            <a href="#" role="menuitem">通知首选项</a>
+            <a href="#" role="menuitem">登录设置</a>
+            <a href="#" role="menuitem">退货设置</a>
+            <a href="#" role="menuitem">礼品选项</a>
+            <a href="#" role="menuitem">"配送设置"</a>
+            <a href="#" role="menuitem">税务设置</a>
+            <a href="#" role="menuitem">用户权限</a>
+            <a href="#" role="menuitem">您的信息和政策</a>
+            <a href="#" role="menuitem">亚马逊物流</a>
+            <a href="#" class="home-settings-logout" role="menuitem">退出</a>
+          </div>
+        </div>
+        <button type="button" class="home-lang-btn" title="语言">
+          <span>ZH</span>
+          <span class="home-lang-caret">▾</span>
+        </button>
+        <a href="#" class="home-help-link">帮助</a>
+      </div>
+    </div>
+
+    <div class="home-subnav-wrap">
+      <nav class="home-subnav" aria-label="快捷导航">
+        <a href="index.html" class="home-subnav-home" title="首页" aria-label="首页">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 3l9 8h-3v9H6v-9H3l9-8z"/></svg>
+        </a>
+        <a href="#">添加商品</a>
+        <a href="inventory.html">管理所有库存</a>
+        <a href="#">批量上传商品</a>
+        <a href="#">管理定价</a>
+        <a href="#">秒杀</a>
+        <a href="#">优惠券</a>
+        <a href="#">广告活动管理</a>
+        <a href="#">vine</a>
+        <a href="#">资料</a>
+        <a href="#">A+ 商品描述管理器</a>
+        <a href="#">账户状况</a>
+        <a href="#">业绩通知</a>
+        <a href="#">Voice of the Customer</a>
+        <a href="#">卖家管理服务</a>
+        <a href="#">管理订单</a>
+        <a href="#">管理亚马逊物流货件和货件计划</a>
+        <a href="#">品牌分析</a>
+        <a href="#">付款</a>
+        <a href="#">Upload Images</a>
+        <a href="#">上传并管理视频</a>
+        <a href="#">退货</a>
+        <a href="#">价格修订</a>
+        <a href="#">管理 SAFE-T 索赔</a>
+        <a href="#">亚马逊物流库存控制面板</a>
+        <a href="#">Customer Reviews</a>
+        <a href="#">库存规划</a>
+        <a href="#">管理退货</a>
+        <a href="#">及时状态</a>
+      </nav>
+      <button type="button" class="home-subnav-edit">编辑</button>
+    </div>
+  </header>
+
+  <div class="st-content">
+    <div class="st-inner">
+      <h1 class="st-page-title">卖家记号</h1>
+      <p class="st-page-desc">您的卖家记号是分配给您的第三方卖家标识符。上传数据时用一个卖家标识，用于将您上传的商品与您的卖家账户进行匹配。</p>
+
+      <div class="st-warning-banner" id="st-warning-banner">
+        <span class="st-warning-icon" aria-hidden="true">⚠</span>
+        <p class="st-warning-text">每个卖家只能拥有并使用一个卖家记号。您不能将其与其他卖家共享。它对于您账户内的每个站点都是一致的。</p>
+        <button type="button" class="st-warning-close" id="st-warning-close" aria-label="关闭">×</button>
+      </div>
+
+      <div class="st-table-panel">
+        <table class="st-table">
+          <thead>
+            <tr>
+              <th class="col-market">市场</th>
+              <th class="col-token">卖家记号</th>
+              <th class="col-action">操作</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr class="st-region-row"><td colspan="3">中东</td></tr>
+            <tr>
+              <td><span class="st-market"><img class="st-flag" src="images/flags/ae.svg" alt="" width="24" height="16">阿联酋</span></td>
+              <td class="st-token">A1YOSL1HVGMOWX</td>
+              <td class="col-action"><button type="button" class="st-copy-btn copy-btn" data-copy="A1YOSL1HVGMOWX">复制</button></td>
+            </tr>
+            <tr class="st-row-alt">
+              <td><span class="st-market"><img class="st-flag" src="images/flags/sa.svg" alt="" width="24" height="16">沙特阿拉伯</span></td>
+              <td class="st-token">A1YOSL1HVGMOWX</td>
+              <td class="col-action"><button type="button" class="st-copy-btn copy-btn" data-copy="A1YOSL1HVGMOWX">复制</button></td>
+            </tr>
+
+            <tr class="st-region-row"><td colspan="3">欧洲</td></tr>
+            <tr class="st-row-active">
+              <td><span class="st-market"><img class="st-flag" src="images/flags/de.svg" alt="" width="24" height="16">德国</span></td>
+              <td class="st-token">A1YOSL1HVGMOWX</td>
+              <td class="col-action"><button type="button" class="st-copy-btn copy-btn" data-copy="A1YOSL1HVGMOWX">复制</button></td>
+            </tr>
+            <tr class="st-row-alt">
+              <td><span class="st-market"><img class="st-flag" src="images/flags/gb.svg" alt="" width="24" height="16">英国</span></td>
+              <td class="st-token">A1YOSL1HVGMOWX</td>
+              <td class="col-action"><button type="button" class="st-copy-btn copy-btn" data-copy="A1YOSL1HVGMOWX">复制</button></td>
+            </tr>
+            <tr>
+              <td><span class="st-market"><img class="st-flag" src="images/flags/fr.svg" alt="" width="24" height="16">法国</span></td>
+              <td class="st-token">A1YOSL1HVGMOWX</td>
+              <td class="col-action"><button type="button" class="st-copy-btn copy-btn" data-copy="A1YOSL1HVGMOWX">复制</button></td>
+            </tr>
+            <tr class="st-row-alt">
+              <td><span class="st-market"><img class="st-flag" src="images/flags/it.svg" alt="" width="24" height="16">意大利</span></td>
+              <td class="st-token">A1YOSL1HVGMOWX</td>
+              <td class="col-action"><button type="button" class="st-copy-btn copy-btn" data-copy="A1YOSL1HVGMOWX">复制</button></td>
+            </tr>
+            <tr>
+              <td><span class="st-market"><img class="st-flag" src="images/flags/es.svg" alt="" width="24" height="16">西班牙</span></td>
+              <td class="st-token">A1YOSL1HVGMOWX</td>
+              <td class="col-action"><button type="button" class="st-copy-btn copy-btn" data-copy="A1YOSL1HVGMOWX">复制</button></td>
+            </tr>
+            <tr class="st-row-alt">
+              <td><span class="st-market"><img class="st-flag" src="images/flags/nl.svg" alt="" width="24" height="16">荷兰</span></td>
+              <td class="st-token">A1YOSL1HVGMOWX</td>
+              <td class="col-action"><button type="button" class="st-copy-btn copy-btn" data-copy="A1YOSL1HVGMOWX">复制</button></td>
+            </tr>
+            <tr>
+              <td><span class="st-market"><img class="st-flag" src="images/flags/pl.svg" alt="" width="24" height="16">波兰</span></td>
+              <td class="st-token">A1YOSL1HVGMOWX</td>
+              <td class="col-action"><button type="button" class="st-copy-btn copy-btn" data-copy="A1YOSL1HVGMOWX">复制</button></td>
+            </tr>
+            <tr class="st-row-alt">
+              <td><span class="st-market"><img class="st-flag" src="images/flags/se.svg" alt="" width="24" height="16">瑞典</span></td>
+              <td class="st-token">A1YOSL1HVGMOWX</td>
+              <td class="col-action"><button type="button" class="st-copy-btn copy-btn" data-copy="A1YOSL1HVGMOWX">复制</button></td>
+            </tr>
+            <tr>
+              <td><span class="st-market"><img class="st-flag" src="images/flags/tr.svg" alt="" width="24" height="16">土耳其</span></td>
+              <td class="st-token">A1YOSL1HVGMOWX</td>
+              <td class="col-action"><button type="button" class="st-copy-btn copy-btn" data-copy="A1YOSL1HVGMOWX">复制</button></td>
+            </tr>
+            <tr class="st-row-alt">
+              <td><span class="st-market"><img class="st-flag" src="images/flags/eg.svg" alt="" width="24" height="16">埃及</span></td>
+              <td class="st-token">A1YOSL1HVGMOWX</td>
+              <td class="col-action"><button type="button" class="st-copy-btn copy-btn" data-copy="A1YOSL1HVGMOWX">复制</button></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="st-back-wrap">
+        <a href="business_info.html" class="st-back-btn">返回</a>
+      </div>
+    </div>
+  </div>
+
+  <footer class="st-footer">
+    <div class="st-footer-left">
+      <select aria-label="语言"><option>中文(简体)</option><option>English</option></select>
+      <a href="#">帮助</a>
+      <a href="#">意见反馈</a>
+    </div>
+    <div>© 1999-2024, Amazon.com, Inc. or its affiliates</div>
+  </footer>
+
+  <script src="js/common.js"></script>
+  <script>
+    document.getElementById('st-warning-close')?.addEventListener('click', function () {
+      document.getElementById('st-warning-banner')?.remove();
+    });
+  </script>
+</body>
+</html>
